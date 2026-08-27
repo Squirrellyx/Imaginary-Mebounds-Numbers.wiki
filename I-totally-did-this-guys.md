@@ -1,0 +1,1 @@
+Welcome to the Imaginary-Mebounds-Numbers git! I totally watched every single game that Angel Reese played in. I can pull all her stats and post them here to make it look really legit too. I'm going to apply my own arbitrary reasonings to what I believe a Mebound should and shouldn't be. Trust my numbers bro, it's real.
